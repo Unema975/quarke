@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "goquark": {
+      "command": "D:\\DLC\\quarke\\tools\\goquark.exe",
+      "args": ["mcp"]
+    },
+    "quark-kb": {
+      "command": "D:\\DLC\\quarke\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "quark_kb.mcp_server"],
+      "env": {
+        "PYTHONPATH": "D:\\DLC\\quarke",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
