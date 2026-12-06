@@ -6,3 +6,6 @@ tools/
 *.log
 .env
 .pytest_cache/
+
+# machine-specific MCP config; use .mcp.example.json as template
+.mcp.json

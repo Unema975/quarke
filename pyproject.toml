@@ -1,8 +1,17 @@
 [project]
 name = "quark-kb"
 version = "0.1.0"
-description = "Read Quark Cloud Drive materials on demand and keep only a text index"
+description = "QuArke: read Quark Cloud Drive study materials on demand, keep only a searchable text index"
+readme = "README.md"
 requires-python = ">=3.13"
+license = { text = "MIT" }
+authors = [{ name = "Unema975" }]
+keywords = ["mcp", "claude", "rag", "sqlite-fts5", "ocr", "quark"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+]
 dependencies = [
   "mcp>=2.3",
   "pymupdf>=2.0",
